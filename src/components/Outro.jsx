@@ -16,6 +16,11 @@ export default function Outro() {
           <br />
           다음 작업에서 또 만나요.
         </p>
+        <div className="outro__cta" data-reveal>
+          <a href={profile.links[0].href} className="btn btn--outline" target="_blank" rel="noreferrer">
+            GitHub <span aria-hidden>↗</span>
+          </a>
+        </div>
       </div>
       <footer className="container footer">
         <span>© 2026 {profile.name}</span>
