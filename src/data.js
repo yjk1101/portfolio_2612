@@ -126,4 +126,21 @@ export const projects = [
     image: '/projects/bookstore.webp',
     links: { github: 'https://github.com/yjk1101/bookstore', demo: 'https://yjk1101.github.io/bookstore/' },
   },
+  {
+    id: 5,
+    title: '아이콘택배',
+    category: '회사',
+    period: '2024.06',
+    team: '회사 · 퍼블리싱 전체 담당',
+    headline: '골프 용품 택배 서비스 예약 사이트',
+    summary: '아이콘 골프 택배 예약 사이트로 골프 용품 택배 예약 서비스',
+    roles: [
+      '전체 페이지 화면 퍼블리싱 구현',
+      '스크롤 이펙트, 슬라이드, 모달 등 인터랙션 구현',
+    ],
+    stack: ['Html', 'JavaScript', 'CSS'],
+    tone: '#3D2BFF',
+    image: null,
+    links: { github: '', demo: '' },
+  },
 ]
