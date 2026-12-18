@@ -9,7 +9,6 @@ export default function Skills() {
           num="02"
           eyebrow="Skills"
           title="화면을 만드는 데 필요한 도구들"
-          desc="직접 써 본 기술과, 그 기술로 무엇을 해결했는지를 중심으로 정리했어요."
           dark
         />
         <div className="skills">

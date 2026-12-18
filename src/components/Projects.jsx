@@ -19,7 +19,6 @@ export default function Projects() {
             num="03"
             eyebrow="Projects"
             title="직접 만들고 다듬은 작업물"
-            desc="문제를 어떻게 정의하고 화면으로 풀어냈는지 중심으로 소개해요."
           />
           <div className="filters" role="tablist">
             {CATEGORIES.map((c) => (
